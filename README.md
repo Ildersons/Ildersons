@@ -1,5 +1,17 @@
-## Hi there 👋
+## Olá, me chamo Ilderson
+### Seja muito bem vindo ao meu perfil!
+Sou formado em Sistemas de Informação pela UFMS, ainda sem experiências profissionais na área, porém, aprimorando meus conhecimentos enquanto essa oportunidade não aparece. 
 
+Atualmente estou focado no desenvolvimento Fullstack com **React** e **Nest** mas tenho experiências acadêmicas com algumas outras linguagens como: C, C++, Python, Java, etc...
+
+E-mail para contato: ildersonsantos1234@gmail.com
+
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40"/>
+          
+
+          
+           
 <!--
 **Ildersons/Ildersons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
